@@ -5,12 +5,12 @@
 
 | No. | API機能No. | API名 | 機能概要 |
 |-----------:|:-----------|:-----------|:---------------------------|
-| 1 | [API-001](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | 全件取得 | 全データを取得する　|
-| 2 | [API-002](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | 一件取得 | IDを指定してデータを取得する　|
-| 3 | [API-003](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | タイトル検索 | タイトルによる曖昧検索でデータを取得する　|
-| 4 | [API-004](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | 作成 | データを作成する　|
-| 5 | [API-005](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | 削除 | 指定したIDのデータを削除する　|
-| 6 | [API-006](http://qiita.com/sunstripe2011/items/9230396febfab2eae2c2#hoge-000) | 更新 | 指定したIDのデータを更新する　|
+| 1 | [API-001](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-001) | 全件取得 | 全データを取得する　|
+| 2 | [API-002](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-002) | 一件取得 | IDを指定してデータを取得する　|
+| 3 | [API-003](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-003) | タイトル検索 | タイトルによる曖昧検索でデータを取得する　|
+| 4 | [API-004](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-004) | 作成 | データを作成する　|
+| 5 | [API-005](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-005) | 削除 | 指定したIDのデータを削除する　|
+| 6 | [API-006](https://github.com/hhhirokunnn/restAPI/wiki/API%E8%A8%AD%E8%A8%88#api-006) | 更新 | 指定したIDのデータを更新する　|
 
 ## API-001
 | API機能No. | API-001 |
